@@ -1,5 +1,18 @@
 [
   {
+    "id": 43523,
+    "name": "Kaizo: Maximum 'Zo (PaneraBred64 Edition)",
+    "url": "https://dl.smwcentral.net/43523/Kaizo%20Maximum%20%27Zo%20PaneraBred64%20Edition.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=43523",
+    "types": [
+      "kaizo"
+    ],
+    "difficulty": "diff_6",
+    "difficultyLabel": "Master",
+    "time": 1796051097,
+    "exits": 10
+  },
+  {
     "id": 42875,
     "name": "YNT MARIO",
     "url": "https://dl.smwcentral.net/42875/ynt_mario_en_v1.0.8.zip",
