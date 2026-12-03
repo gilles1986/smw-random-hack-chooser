@@ -1,5 +1,31 @@
 [
   {
+    "id": 43566,
+    "name": "Maker's Mark",
+    "url": "https://dl.smwcentral.net/43566/Makers%20Mark%20.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=43566",
+    "types": [
+      "kaizo"
+    ],
+    "difficulty": "diff_6",
+    "difficultyLabel": "Master",
+    "time": 1796266306,
+    "exits": 18
+  },
+  {
+    "id": 43819,
+    "name": "Breaker Shells",
+    "url": "https://dl.smwcentral.net/43819/BreakerShells.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=43819",
+    "types": [
+      "kaizo"
+    ],
+    "difficulty": "diff_5",
+    "difficultyLabel": "Expert",
+    "time": 1796254976,
+    "exits": 6
+  },
+  {
     "id": 43523,
     "name": "Kaizo: Maximum 'Zo (PaneraBred64 Edition)",
     "url": "https://dl.smwcentral.net/43523/Kaizo%20Maximum%20%27Zo%20PaneraBred64%20Edition.zip",
