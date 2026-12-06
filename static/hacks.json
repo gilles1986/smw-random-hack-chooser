@@ -1,5 +1,18 @@
 [
   {
+    "id": 43939,
+    "name": "Legacy",
+    "url": "https://dl.smwcentral.net/43939/LEGACY.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=43939",
+    "types": [
+      "kaizo"
+    ],
+    "difficulty": "diff_4",
+    "difficultyLabel": "Advanced",
+    "time": 1796445400,
+    "exits": 26
+  },
+  {
     "id": 43566,
     "name": "Maker's Mark",
     "url": "https://dl.smwcentral.net/43566/Makers%20Mark%20.zip",
