@@ -1,5 +1,18 @@
 [
   {
+    "id": 43538,
+    "name": "Pinky Sloop Gloop",
+    "url": "https://dl.smwcentral.net/43538/PSG%201.1%20Release.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=43538",
+    "types": [
+      "kaizo"
+    ],
+    "difficulty": "diff_6",
+    "difficultyLabel": "Master",
+    "time": 1796687843,
+    "exits": 11
+  },
+  {
     "id": 43939,
     "name": "Legacy",
     "url": "https://dl.smwcentral.net/43939/LEGACY.zip",
