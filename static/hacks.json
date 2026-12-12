@@ -1,5 +1,18 @@
 [
   {
+    "id": 43968,
+    "name": "Another Mario World",
+    "url": "https://dl.smwcentral.net/43968/Another%20Mario%20World%201.2.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=43968",
+    "types": [
+      "standard"
+    ],
+    "difficulty": "diff_2",
+    "difficultyLabel": "Casual",
+    "time": 1796979218,
+    "exits": 54
+  },
+  {
     "id": 43538,
     "name": "Pinky Sloop Gloop",
     "url": "https://dl.smwcentral.net/43538/PSG%201.1%20Release.zip",
