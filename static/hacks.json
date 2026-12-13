@@ -1,5 +1,31 @@
 [
   {
+    "id": 44014,
+    "name": "Legacy",
+    "url": "https://dl.smwcentral.net/44014/LEGACY_1.11.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=44014",
+    "types": [
+      "kaizo"
+    ],
+    "difficulty": "diff_4",
+    "difficultyLabel": "Advanced",
+    "time": 1797091219,
+    "exits": 26
+  },
+  {
+    "id": 44061,
+    "name": "Inshelligence",
+    "url": "https://dl.smwcentral.net/44061/Inshelligence.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=44061",
+    "types": [
+      "kaizo"
+    ],
+    "difficulty": "diff_5",
+    "difficultyLabel": "Expert",
+    "time": 1797082452,
+    "exits": 12
+  },
+  {
     "id": 43968,
     "name": "Another Mario World",
     "url": "https://dl.smwcentral.net/43968/Another%20Mario%20World%201.2.zip",
