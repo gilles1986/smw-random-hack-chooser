@@ -1,5 +1,18 @@
 [
   {
+    "id": 43531,
+    "name": "Truc Bidule",
+    "url": "https://dl.smwcentral.net/43531/Truc_Bidule.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=43531",
+    "types": [
+      "standard"
+    ],
+    "difficulty": "diff_5",
+    "difficultyLabel": "Expert",
+    "time": 1797194309,
+    "exits": 43
+  },
+  {
     "id": 44014,
     "name": "Legacy",
     "url": "https://dl.smwcentral.net/44014/LEGACY_1.11.zip",
