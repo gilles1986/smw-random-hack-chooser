@@ -1,5 +1,18 @@
 [
   {
+    "id": 44101,
+    "name": "A Pretty bad idea",
+    "url": "https://dl.smwcentral.net/44101/Pretty_bad.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=44101",
+    "types": [
+      "kaizo"
+    ],
+    "difficulty": "diff_6",
+    "difficultyLabel": "Master",
+    "time": 1797478932,
+    "exits": 8
+  },
+  {
     "id": 44017,
     "name": "Bread Blast Quest",
     "url": "https://dl.smwcentral.net/44017/BBQ%20alpha.zip",
