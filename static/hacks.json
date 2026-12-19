@@ -1,5 +1,18 @@
 [
   {
+    "id": 44149,
+    "name": "Anita Kaizo Land",
+    "url": "https://dl.smwcentral.net/44149/Anita_Bananita.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=44149",
+    "types": [
+      "kaizo"
+    ],
+    "difficulty": "diff_2",
+    "difficultyLabel": "Casual",
+    "time": 1797651603,
+    "exits": 11
+  },
+  {
     "id": 44101,
     "name": "A Pretty bad idea",
     "url": "https://dl.smwcentral.net/44101/Pretty_bad.zip",
