@@ -1,5 +1,18 @@
 [
   {
+    "id": 44110,
+    "name": "Star World <3",
+    "url": "https://dl.smwcentral.net/44110/STARWORLD3.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=44110",
+    "types": [
+      "standard"
+    ],
+    "difficulty": "diff_4",
+    "difficultyLabel": "Advanced",
+    "time": 1797678108,
+    "exits": 12
+  },
+  {
     "id": 44149,
     "name": "Anita Kaizo Land",
     "url": "https://dl.smwcentral.net/44149/Anita_Bananita.zip",
