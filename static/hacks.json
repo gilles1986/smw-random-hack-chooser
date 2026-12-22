@@ -1,5 +1,31 @@
 [
   {
+    "id": 44030,
+    "name": "Another Mario World",
+    "url": "https://dl.smwcentral.net/44030/Another%20Mario%20World%20v1.2.1.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=44030",
+    "types": [
+      "standard"
+    ],
+    "difficulty": "diff_2",
+    "difficultyLabel": "Casual",
+    "time": 1797826310,
+    "exits": 54
+  },
+  {
+    "id": 43178,
+    "name": "Mount Pentimento",
+    "url": "https://dl.smwcentral.net/43178/Mount%20Pentimento%20%28V1.2%29.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=43178",
+    "types": [
+      "standard"
+    ],
+    "difficulty": "diff_4",
+    "difficultyLabel": "Advanced",
+    "time": 1797826301,
+    "exits": 117
+  },
+  {
     "id": 44110,
     "name": "Star World <3",
     "url": "https://dl.smwcentral.net/44110/STARWORLD3.zip",
