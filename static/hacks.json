@@ -1,5 +1,18 @@
 [
   {
+    "id": 43933,
+    "name": "The Crimson Castle",
+    "url": "https://dl.smwcentral.net/43933/The%20Crimson%20Castle%20v1.1.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=43933",
+    "types": [
+      "kaizo"
+    ],
+    "difficulty": "diff_6",
+    "difficultyLabel": "Master",
+    "time": 1797964825,
+    "exits": 14
+  },
+  {
     "id": 44030,
     "name": "Another Mario World",
     "url": "https://dl.smwcentral.net/44030/Another%20Mario%20World%20v1.2.1.zip",
