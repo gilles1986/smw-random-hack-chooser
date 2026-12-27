@@ -1,5 +1,18 @@
 [
   {
+    "id": 44200,
+    "name": "REMIX",
+    "url": "https://dl.smwcentral.net/44200/REMIX1.2.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=44200",
+    "types": [
+      "kaizo"
+    ],
+    "difficulty": "diff_5",
+    "difficultyLabel": "Expert",
+    "time": 1798342593,
+    "exits": 12
+  },
+  {
     "id": 43515,
     "name": "WHITEMOUSE HACK",
     "url": "https://dl.smwcentral.net/43515/whitemousehack.zip",
