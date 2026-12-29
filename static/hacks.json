@@ -1,5 +1,18 @@
 [
   {
+    "id": 44291,
+    "name": "Anita Kaizo Land",
+    "url": "https://dl.smwcentral.net/44291/Anita_Bananita.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=44291",
+    "types": [
+      "kaizo"
+    ],
+    "difficulty": "diff_4",
+    "difficultyLabel": "Advanced",
+    "time": 1798431505,
+    "exits": 11
+  },
+  {
     "id": 44200,
     "name": "REMIX",
     "url": "https://dl.smwcentral.net/44200/REMIX1.2.zip",
