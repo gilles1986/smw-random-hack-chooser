@@ -1,5 +1,18 @@
 [
   {
+    "id": 43910,
+    "name": "The Great Giana Sisters 2: The lol Levels",
+    "url": "https://dl.smwcentral.net/43910/The%20Great%20Giana%20Sisters%202%20The%20lol%20Levels.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=43910",
+    "types": [
+      "standard"
+    ],
+    "difficulty": "diff_3",
+    "difficultyLabel": "Intermediate",
+    "time": 1798578205,
+    "exits": 41
+  },
+  {
     "id": 44291,
     "name": "Anita Kaizo Land",
     "url": "https://dl.smwcentral.net/44291/Anita_Bananita.zip",
