@@ -1,5 +1,44 @@
 [
   {
+    "id": 43271,
+    "name": "The 4 Heroes Of The Great Land",
+    "url": "https://dl.smwcentral.net/43271/The4HeroesOfTheGreatLand.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=43271",
+    "types": [
+      "standard"
+    ],
+    "difficulty": "diff_4",
+    "difficultyLabel": "Advanced",
+    "time": 1798678383,
+    "exits": 37
+  },
+  {
+    "id": 44309,
+    "name": "Kawaii Shell",
+    "url": "https://dl.smwcentral.net/44309/KawaiiShell.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=44309",
+    "types": [
+      "kaizo"
+    ],
+    "difficulty": "diff_3",
+    "difficultyLabel": "Intermediate",
+    "time": 1798648433,
+    "exits": 15
+  },
+  {
+    "id": 43528,
+    "name": "Tarot",
+    "url": "https://dl.smwcentral.net/43528/Tarot.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=43528",
+    "types": [
+      "kaizo"
+    ],
+    "difficulty": "diff_6",
+    "difficultyLabel": "Master",
+    "time": 1798604345,
+    "exits": 20
+  },
+  {
     "id": 43910,
     "name": "The Great Giana Sisters 2: The lol Levels",
     "url": "https://dl.smwcentral.net/43910/The%20Great%20Giana%20Sisters%202%20The%20lol%20Levels.zip",
