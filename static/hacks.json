@@ -1,5 +1,18 @@
 [
   {
+    "id": 44106,
+    "name": "Midsummer",
+    "url": "https://dl.smwcentral.net/44106/Midsummer%201.1.zip",
+    "page_url": "https://www.smwcentral.net/?p=section&a=details&id=44106",
+    "types": [
+      "kaizo"
+    ],
+    "difficulty": "diff_5",
+    "difficultyLabel": "Expert",
+    "time": 1798764392,
+    "exits": 19
+  },
+  {
     "id": 43271,
     "name": "The 4 Heroes Of The Great Land",
     "url": "https://dl.smwcentral.net/43271/The4HeroesOfTheGreatLand.zip",
